@@ -1,0 +1,6 @@
+apiVersion: v2
+name: customer-portal
+description: customer-portal microservice for NovaShop
+type: application
+version: 2.0.0
+appVersion: "2.0.0"
